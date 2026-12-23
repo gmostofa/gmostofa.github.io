@@ -1,943 +1,223 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>GM's Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
+<html lang="en"><head><meta charset="utf-8">
+<title>Golam Mostofa, Unity game developer and level designer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffcf24'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%231d1440' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<meta name="description" content="Golam Mostofa is a Unity game developer. Creator of Prank Master 3D (100M+ downloads) and level designer on Hole It 3D.">
+<link rel="canonical" href="https://gmostofa.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gmostofa.github.io/"><meta property="og:title" content="Golam Mostofa, Unity game developer and level designer"><meta property="og:description" content="Play a level, then roll through a career in games. Creator of Prank Master 3D (100M+ downloads), level designer on Hole It 3D."><meta property="og:image" content="https://gmostofa.github.io/img/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffcf24">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo Da 2";font-weight:800;src:url(lib/baloo-800.woff2);font-display:swap}
+@font-face{font-family:"Hind Siliguri";font-weight:400;src:url(lib/hind-400.woff2);font-display:swap}
+@font-face{font-family:"Hind Siliguri";font-weight:600;src:url(lib/hind-600.woff2);font-display:swap}
+:root{color-scheme:light;--ink:#1d1440;--sun:#ffcf24;--sky:#1fa8ee;--red:#db2320;--soft:#5a5278}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.big{font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,50px)}h3{font-size:24px}p{margin:0;max-width:62ch;text-wrap:pretty}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1240px;margin:auto}.head{display:grid;gap:10px;margin-bottom:clamp(24px,3.5vw,44px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 22px 2px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:19px;text-decoration:none;cursor:pointer}
+.btn.alt{background:#fff;color:var(--ink)}.btn:hover{filter:brightness(1.12)}.btn.alt:hover{filter:brightness(.94)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.row{display:flex;flex-wrap:wrap;gap:10px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
 
 <style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
+nav{position:sticky;top:0;z-index:9;background:var(--sun);display:flex;align-items:center;gap:20px;padding:8px max(5vw,18px)}
+nav b{font:800 23px/1 "Baloo Da 2",sans-serif;padding-top:5px;margin-right:auto;white-space:nowrap}nav b a{text-decoration:none}
+nav .links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}nav .links a{flex:none;text-decoration:none;font-weight:600;padding:9px 11px;border-radius:10px}nav .links a:hover{background:#ffffff80}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:0 12px;padding-block:8px 2px}nav b{width:100%}nav .links{margin-left:-11px}}
+.hero{background:var(--sun);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:12px;padding:0 max(2vw,10px) 28px max(5vw,18px);min-height:min(calc(100vh - 62px),780px)}
+.hero h1{font-size:clamp(38px,5vw,68px);line-height:.98}.say{display:grid;gap:18px;padding-bottom:20px}.say p{font-size:clamp(17px,1.5vw,20px);max-width:36ch}
+.game{position:relative;display:grid;gap:6px}.game canvas{display:block;width:100%;height:clamp(400px,46vw,620px);touch-action:none;cursor:none;border-radius:20px}
+.hud{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;min-height:58px}
+.chip{display:flex;align-items:center;gap:4px;background:#fff;border-radius:14px;padding:3px 12px 3px 5px;font:800 21px/1 "Baloo Da 2",sans-serif;font-variant-numeric:tabular-nums}.chip img{width:44px;height:44px}.chip span{padding-top:4px;min-width:1.3em;text-align:center}
+.chip.hit{animation:hit .18s}.chip.done{background:#23b26d;color:#fff}@keyframes hit{50%{transform:scale(1.12)}}
+.clock{background:var(--ink);color:#fff;padding:12px 14px 8px;min-height:50px}
+.card{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(430px,94%);background:#fff;border-radius:20px;padding:20px 22px;display:grid;gap:12px;box-shadow:0 8px 0 #1d144026}.card[hidden]{display:none}.card h2{font-size:29px}
+.tip{text-align:center;font-weight:600;margin:auto;font-size:16px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:18px max(3vw,10px) 24px;gap:14px}.say{padding:0 8px;gap:14px}.say p{max-width:52ch}.hero h1{font-size:clamp(36px,9.6vw,60px)}.game canvas{height:clamp(300px,76vw,560px)}}
+@media(max-height:480px){.game canvas{height:62vh}}
 </style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Golam Mostofa</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-				<li class="nav-item"><a href="#project-section-2" class="nav-link"><span>Assets</span></a></li>
-				<li class="nav-item"><a href="#project-section-3" class="nav-link"><span>Play</span></a></li>
-				<li class="nav-item"><a href="#coding-stats" class="nav-link"><span>Stats</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_100.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Golam Mostofa (GM)</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Game Developer  ',
-						'YouTuber  ',
-						'Engineer   ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						let index = 0;
-
-						function playTypingAnimation(text) {
-							let i = 0;
-							const interval = setInterval(() => {
-								typingAnimationElement.textContent += text[i];
-								i++;
-								if (i >= text.length) {
-									clearInterval(interval);
-									setTimeout(() => {
-										typingAnimationElement.textContent = '';
-										index = (index + 1) % typingTexts.length;
-										playTypingAnimation(typingTexts[index]);
-									}, 1500); // Pause before next text
-								}
-							}, 100); // Typing speed
-						}
-						playTypingAnimation(typingTexts[index]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>A Unity3D Game Developer</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.youtube.com/@learnwithgm6927"  target="_blank" class="btn btn-primary py-3 px-4">YouTube</a> 
-							<a href="https://github.com/gmostofa" target="_blank" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-	
-	
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Golam Mostofa</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Unity3D Game Developer</span></p>
-										<p><span class="title-s">Experience: </span> <span>7+ years</span></p>
-										<p><span class="title-s">Address: </span> <span>Dhaka, Bangladesh</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>Unity3D (Game Engine)</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>C#</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-
-									<span>Play Canvas (Web Game Engine)</span> <span class="pull-right">60%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="50" aria-valuemin="0"
-											 aria-valuemax="100"></div>
-									</div>
-
-									<span>Cocos Creator (Web Game Engine)</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="50" aria-valuemin="0"
-											 aria-valuemax="100"></div>
-									</div>
-									
-									<span>Javascript</span> <span class="pull-right">55%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 55%" aria-valuenow="55" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Android Development</span> <span class="pull-right">50%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>I am a skilled Unity 3D Game Developer with a passion for creating engaging and visually captivating games. With expertise in C# programming and Unity’s development environment, I excel in designing and implementing dynamic game mechanics and immersive environments. My experience spans the full development cycle, from concept to launch, with a keen eye for detail and performance optimization.
-									Driven by creativity and a love for technology, I thrive in collaborative settings where I can tackle complex challenges and innovate. I’m always exploring new techniques and trends to enhance my skills and contribute to exciting projects. Let’s connect and build the next great gaming experience together!</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Game Development &amp; Gameplay programming</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of Engineering</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Bangla</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>Firebase, Git, Asana, Google Analytics &amp; Android Development</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography, Teaching</span></li>
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-
-								<!--<p class="mb-4">
-									<span class="number" data-number="30">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>-->
-
-								<p><a href="https://www.linkedin.com/in/golammostofa007/" target="_blank" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-            <h2 class="mb-4">Resume</h2>
-            <p>Detail-oriented Unity 3D Game Developer with a strong background in creating immersive and interactive experiences. Proficient in C# and Unity engine, with a track record of developing engaging gameplay mechanics and optimizing performance. Known for combining technical expertise with creative problem-solving to deliver innovative solutions. Eager to contribute to dynamic projects and advance the field of game development.</p>
-          </div>
-        </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">March/2023-October/2023</span>
-						<h2>Senior Game Programmer</h2>
-						<span class="position">Kolpoverse Studios</span>
-						<p class="mt-4">At Kolpoverse Studios, we strive to cultivate an environment that encourages endless creativity and sparks joy through play. 
-							<ul>
-								<li>As a senior Game programmer, i played a key role in designing and developing hybrid casual games specifically for market testing.</li>
-								<li>Directly collaborated with game designers to ensure the balanced game economy and worked closely with artist to faciliate the timely delivery of assets for development.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">April/2020-February/2023</span>
-						<h2>Game Programmer</h2>
-						<span class="position">Alpha Potato</span>
-						<p class="mt-4">Alpha Potato is a team of passionate professionals, who makes hyper-casual games for mobile devices (Android and iOS). 
-							<ul>
-								<li>Achieved a remarkable milestone by creating "Prank Master 3D", the blockbuster hit that has garnered over 100 million downloads on Android and IOS platforms worldwide.</li>
-								<li>Proficiently developed numerous prototypes of hyper and hybrid casual games from inception to delivery.</li>
-							</ul>
-						</p>
-					</div>
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">November/2019-April/2020</span>
-						<h2>Game Trainer(Contractual)</h2>
-						<span class="position">Logical Traingle</span>
-						<p class="mt-4">Logical Traingle is a training institute that trains up students on different development sector. 
-							<ul>
-								<li>As a head trainer of Game Development, i trained around 50+ students on 6 months using Unity3D Game Engine.</li>
-								<li>Worked closely with the students to make them a skilled game developer from scratch to publishing.</li>
-							</ul>
-						</p>
-					</div>
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">October/2015-October/2019</span>
-						<h2>Lead Game Programmer</h2>
-						<span class="position">Pechas Game Studios</span>
-						<p class="mt-4">Pechas Game Studios was born out of the love and passion for gaming, focusing on developing unique simulation, sports and strategy games. 
-							<ul>
-								<li>Worked on highly acclaimed project "Goli Cricket", a realtime multiplayer cricket game using unity3d, Gamesparks, Firebase.</li>
-								<li>Contributed to the development of "Cricket Career","Cricket Career Super League", an engaging Cricket managerial journey game.</li>
-							</ul>
-						</p>
-					</div>
-				</div>
-
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2010-2015</span>
-    					<h2>Bachelor of Engineering</h2>
-    					<span class="position">Rajshahi University Of Engineering and Technology</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2008-2010</span>
-    					<h2>Higher Secondary School</h2>
-    					<span class="position">Birgonj Govt High School</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-				</div>
-    		</div>
-			<!--
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div>-->
-
-    	</div>
-    </section>
-
-	
-	
-    <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h2 class="mb-4">Projects</h2>
-            <p>Below are some of the projects i have worked on.</p>
-          </div>
-        </div>
-
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://play.google.com/store/apps/details?id=com.alphapotato.prankster" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_1.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.alphapotato.prankster" target="_blank">Prank Master 3D (Android)</a></h3>
-                <p>Creator of this blockbuster hit game from scratch to publishing. It was published one of the most famous publisher "Lion Studios".</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://apps.apple.com/us/app/prank-master-3d/id1528127833" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_2.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://apps.apple.com/us/app/prank-master-3d/id1528127833" target="_blank" class="position">Prank Master 3D (IOS)</a></h3>
-                <p>Creator of this blockbuster hit game from scratch to publishing. It was published one of the most famous publisher "Lion Studios".</p>
-              </div>
-            </div>
-          </div>
-
-		  <div class="col-md-4 d-flex ftco-animate">
-			<div class="blog-entry justify-content-end">
-			<a href="https://play.google.com/store/apps/details?id=com.zapak.cc.superleague" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_9.png');">
-			</a>
-			<div class="text mt-3 float-right d-block">
-
-			  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.zapak.cc.superleague" target="_blank">Cricket Career Super League</a></h3>
-			  <p>Created the cricket gameplay experiences and a data management backend to simulate a lots of player career data using Unity3D.</p>
-			</div>
-		  </div>
-		</div>
-
-
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://www.youtube.com/watch?v=VfEryuvHmTQ" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_8.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://www.youtube.com/watch?v=VfEryuvHmTQ" target="_blank">Goli Cricket</a></h3>
-				  <p>Created the Realtime Multiplayer experience using Gamesparks, Firebase and unity3D.</p>
-				</div>
-			  </div>
-			</div>
-
-		
-
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://play.google.com/store/apps/details?id=com.kolpoverse.mergecitypuzzle" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_5.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.kolpoverse.mergecitypuzzle" target="_blank">Merge City Puzzle</a></h3>
-				  <p>Created the merge system and gameplay and a independent module of merge mechanics that can used anywhere.</p>
-				</div>
-			  </div>
-			</div>
-
-			
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://play.google.com/store/apps/details?id=com.kolpoverse.kitchenhero" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_6.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.kolpoverse.kitchenhero" target="_blank">Kitchen Hero</a></h3>
-				  <p>Created the arcade idle mechanics with gameplay for testing.</p>
-				</div>
-			  </div>
-			</div>
-
-		 </div>
-
-		 <br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://play.google.com/store/apps/details?id=com.kolpoverse.clubowner" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_7.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.kolpoverse.clubowner" target="_blank">Club Owner</a></h3>
-				  <p>Created idle game mechanics with some short side gameplay to engage the users.</p>
-				</div>
-			  </div>
-			</div>
-
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://play.google.com/store/apps/details?id=com.alphapotato.pawnshopmaster" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/pawnshopmaster.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.alphapotato.pawnshopmaster" target="_blank">Pawn Shop Master</a></h3>
-				  <p>Trade old item wisely and become the tycoon.</p>
-				</div>
-			  </div>
-			</div>
-			<!--
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry">
-				<a href="https://play.google.com/store/apps/details?id=com.alphapotato.channelsurfer" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/proj_3.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://play.google.com/store/apps/details?id=com.alphapotato.channelsurfer" target="_blank">Channel Surfer</a></h3>
-				  <p>Hyper casual prototype for market testing.</p>
-				</div>
-			  </div>
-			</div>
-
-			-->
-			
-		 </div>
-
-	  </div>
-    </section>
-
-
-
-	<section class="ftco-section" id="project-section-2">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h2 class="mb-4">Unity Assets</h2>
-					<p>Below are some of the assets published on Unity Asset Store. Check this out!</p>
-				</div>
-			</div>
-
-			<div class="row d-flex">
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://assetstore.unity.com/packages/tools/utilities/scene-utility-254891" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/SceneUtility.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://assetstore.unity.com/packages/tools/utilities/scene-utility-254891" target="_blank">Easy Scene Utility</a></h3>
-							<p>It will use as finding project scenes faster. No need to find scenes folder by folder. You will get all scenes in one place with more functionalities.</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://assetstore.unity.com/packages/tools/utilities/easy-editor-save-257189" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/EasyEditorSave.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://assetstore.unity.com/packages/tools/utilities/easy-editor-save-257189" target="_blank">Easy PlayMode Saver</a></h3>
-							<p>Save Runtime Changed component Data & paste it at Edit time. Make your Level Design and Debugging Faster.</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://assetstore.unity.com/packages/tools/utilities/quick-inspector-309957" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/QuickInspector.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://assetstore.unity.com/packages/tools/utilities/quick-inspector-309957" target="_blank">Quick Inspector</a></h3>
-							<p>Quick Inspector streamlines Unity workflow with a grid-based view for quick component selection, inspection, and management—efficient, intuitive, and visually polished!</p>
-						</div>
-					</div>
-				</div>
-
-				
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://assetstore.unity.com/packages/tools/utilities/prefab-version-control-pvc-350880" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/PVC.jpg');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://assetstore.unity.com/packages/tools/utilities/prefab-version-control-pvc-350880" target="_blank">Prefab Version Control (PVC)</a></h3>
-							<p>Prefab Version Control (PVC) lets you save prefab versions, roll back changes, and protect your workflow directly inside Unity—making prefab iteration safer, faster, and stress-free.</p>
-						</div>
-					</div>
-				</div>
-				
-			</div>
-		</div>
-	</section>
-
-
-	
-	<section class="ftco-section" id="project-section-3">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h2 class="mb-4">Play on web</h2>
-					<p>Play these games on web</p>
-				</div>
-			</div>
-
-			<div class="row d-flex">
-				
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://gmostofa.itch.io/treezzle" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/treezzle_image.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://gmostofa.itch.io/treezzle" target="_blank">Treezzle (Play on itch.io)</a></h3>
-							<p>Treezzle game prototype. Play at your browser and solve the mystery of puzzle!</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://gmostofa.itch.io/fit-master-3d" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/1920_1080_fitmaster.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://gmostofa.itch.io/fit-master-3d" target="_blank">Fit Master 3D (Play on itch.io)</a></h3>
-							<p>Fit Master 3D game prototype. Play at your browser and fit all food on box!</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://gmostofa.itch.io/fit-master-3d" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/1920_1080_fitmaster.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://playgama.com/game/fit-master-3d" target="_blank">Fit Master 3D (Play on Playgama)</a></h3>
-							<p>Fit Master 3D game prototype. Play at your browser and fit all food on box!</p>
-						</div>
-					</div>
-				</div>
-				
-			</div>
-
-			
-			<div class="row d-flex justify-content-center">
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://playgama.com/game/happy-swing" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/1920_1080_happyswing.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://playgama.com/game/happy-swing" target="_blank">Happy Swing (Play on Playgama)</a></h3>
-							<p>Embark on a captivating adventure in Happy Swing, a free online game where timing is your best ally.</p>
-						</div>
-					</div>
-				</div>
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://playgama.com/game/flower-sort-3d" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/Flower Sort 3D.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://playgama.com/game/flower-sort-3d" target="_blank">Flower Sort 3D (Play on Playgama)</a></h3>
-							<p>Drag flower petals between vases until each pot holds three matching blooms—then watch them vanish in a satisfying puff.</p>
-						</div>
-					</div>
-				</div>
-				
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://playgama.com/game/solitaire-emoji-jam" target="_blank" class="block-20 zoom-effect" style="background-image: url('images/Solitaire Emoji Jam.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://playgama.com/game/solitaire-emoji-jam" target="_blank">Solitaire Emoji Jam(Play on Playgama)</a></h3>
-							<p>Solitaire Emoji Jam flips the classic card game on its head.</p>
-						</div>
-					</div>
-				</div>
-
-			</div>
-			
-		</div>
-	</section>
-
-	
-	<section class="ftco-section pb-6 pt-4" id="coding-stats">
-		<div class="container pb-5">
-			<div class="row justify-content-center mb-4">
-				<div class="col-md-10 heading-section text-center ftco-animate">
-					<h2 class="mb-3 text-white">Coding Stats</h2>
-					<p class="text-muted">Track my coding journey across LeetCode and GitHub</p>
-				</div>
-			</div>
-			<div class="row">
-				<!-- LeetCode Stats -->
-				<div class="col-md-6 mb-4">
-					<div class="p-4 border rounded shadow-sm h-100 text-center" style="background-color: #f0f0f0;">
-						<h4 class="mb-3 text-dark">LeetCode Stats</h4>
-						<img src="https://leetcard.jacoblin.cool/gmostofa?ext=contest" class="img-fluid mb-3" alt="LeetCode Stats" />
-						<!-- LeetCode Contribution Heatmap (approximation) -->
-						<img src="https://leetcard.jacoblin.cool/gmostofa?theme=dark&ext=heatmap" class="img-fluid mb-3" alt="LeetCode Heatmap" />
-						<a href="https://leetcode.com/gmostofa" target="_blank" class="btn btn-primary">View LeetCode Profile</a>
-					</div>
-				</div>
-
-				<!-- GitHub Stats -->
-				<div class="col-md-6 mb-4">
-					<div class="p-4 border rounded shadow-sm h-100 text-center" style="background-color: #f0f0f0;">
-						<h4 class="mb-3 text-dark">GitHub Stats</h4>
-
-						<!-- Comprehensive Stats Card (includes commits, PRs, issues, stars, languages, etc.) -->
-						<img src="https://metrics.lecoq.io/gmostofa?template=classic&base=activity%2C%20community%2C%20repositories&config.timezone=Asia%2FDhaka"
-							 class="img-fluid mb-3 rounded" alt="GitHub Metrics" loading="lazy" />
-
-						<!-- Streak + Contribution Calendar (modern isometric style) -->
-						<img src="https://metrics.lecoq.io/gmostofa?template=classic&isocalendar=1&isocalendar.duration=full-year&config.timezone=Asia%2FDhaka"
-							 class="img-fluid mb-3 rounded" alt="Contribution Streak & Calendar" loading="lazy" />
-
-						<!-- Your reliable classic heatmap (kept as backup) -->
-						<img src="https://ghchart.rshah.org/00a1f1/gmostofa"
-							 class="img-fluid mb-3 rounded" alt="GitHub Contribution Heatmap" loading="lazy" />
-
-						<a href="https://github.com/gmostofa" target="_blank" class="btn btn-dark">View GitHub Profile</a>
-					</div>
-				</div>
-				
-			</div>
-		</div>
-	</section>
-	
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-		<!--
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="1000">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Cups of coffee</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-	-->
-		
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.png)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve problems in various ways &amp; try to give the feel of pure gaming experience </h4>
-						<br>
-						<p><a href="https://github.com/gmostofa" target="_blank" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Dhaka, Bangladesh</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://+8801716005858">+ 88 017 1600 5858</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:info@yoursite.com">mostofart@gmail.com</a></p>
-	          </div>
-          </div>
-
-		  <!--
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="#">resumelink</a></p>
-	          </div>
-          </div>
-		-->
-
-		  <div class="container">
-			<br>
-			<br>
-
-			<!--<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div>-->
-
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://www.youtube.com/@learnwithgm6927" target="_blank"><span class="icon-youtube"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/golammostofa007/" target="_blank"><span class="icon-linkedin"></span></a></li> 
-
-					<!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-twitter"></span></a></li>
-					  <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li>-->
-
-					</ul>
-				<br>
-		   </div>
-   </div>
-	  </div>
- </section>
-
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
-</html>
+<nav><b><a href="#top">Golam Mostofa</a></b><div class="links"><a href="#games">Games</a><a href="#design">Level design</a><a href="#play">Play</a><a href="#tools">Unity tools</a><a href="#career">Career</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="top">
+ <div class="say"><h1>I build games, then I design the levels</h1>
+  <p>I’m Golam Mostofa, a Unity game developer in Dhaka. I created Prank Master 3D, downloaded more than 100 million times. Now I design levels for Hole It 3D at playnoob, with over 300 made so far.</p>
+  <div class="row"><a class="btn" href="#games">See my games</a><a class="btn alt" href="#contact">Contact me</a></div></div>
+ <div class="game" id="game"><div class="hud" id="hud" aria-live="off"></div>
+  <canvas id="c" tabindex="0" aria-label="Playable level. Move the hole with the mouse, a finger or the arrow keys to swallow the pieces."></canvas>
+  <p class="tip" id="tip">Move the hole over the pieces. Clear the ones shown above.</p>
+  <div class="card" id="card" hidden role="status"><h2 id="ch"></h2><p id="cp"></p><div class="row" id="cb"></div></div></div>
+</header>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,56px);align-items:center;margin-bottom:clamp(32px,5vw,64px)}.feat.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feat.flip>:first-child{order:2}.feat img{border-radius:22px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat h3{font-size:clamp(28px,3.4vw,40px)}.feat>div{display:grid;gap:12px;justify-items:start}.big{font-size:clamp(46px,7vw,88px);color:var(--red);line-height:.9}.role{font-weight:600}.note{font-size:14px;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}.three a,.five a{text-decoration:none;display:grid;gap:8px;align-content:start}.three img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px}.three a:hover h3,.five a:hover h3{text-decoration:underline}
+@media(max-width:760px){.feat,.feat.flip{grid-template-columns:minmax(0,1fr)}.feat.flip>:first-child{order:0}.three{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.three h3{font-size:20px}.three p{font-size:15px}}@media(max-width:480px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="games"><div class="in">
+ <div class="head"><h2>Games I’ve worked on</h2></div>
+ <article class="feat"><img src="img/prank.webp" alt="Prank Master 3D artwork"><div><h3>Prank Master 3D</h3><span class="big">100M+</span><p class="role">downloads on Android and iOS. Game programmer, Alpha Potato</p><p>I created it from the first prototype to the store release, published by Lion Studios.</p><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.alphapotato.prankster">Google Play</a><a class="btn" href="https://apps.apple.com/us/app/prank-master-3d/id1528127833">App Store</a></div></div></article>
+ <article class="feat flip"><img src="img/spiral.webp" alt="A spiral of stacked candy and fruit towers with a hole in the middle"><div><h3>Hole It 3D</h3><span class="big">300+</span><p class="role">levels designed from scratch. Creative level designer, playnoob</p><p>I plan each level’s shape, piece placement and difficulty. The game has 5M+ downloads on Google Play and a 4.7 rating from 42K players on the US App Store.</p><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.rocket.holeit&amp;hl=en">Google Play</a><a class="btn" href="https://apps.apple.com/us/app/hole-it-3d/id6740699102">App Store</a></div><p class="note">Picture: an original level made for this site, not a screenshot of the game.</p></div></article>
+ <div class="three" id="more"></div></div></section>
+
+<style>
+#design{background:var(--sky)}.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(20px,4vw,52px);align-items:center}.lab svg{display:block;width:100%;background:#0d6fc4;border-radius:22px}
+.lab .txt{display:grid;gap:14px}.lab .txt p{min-height:6.2em}#stage{width:100%;height:44px;accent-color:var(--ink);cursor:pointer}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.tabs button{font:600 16px "Hind Siliguri",sans-serif;min-height:44px;padding:4px;border:0;border-radius:12px;background:#ffffff66;color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.make{margin-top:clamp(40px,6vw,76px);display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(20px,4vw,52px);align-items:center}.grid{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px;background:#0d6fc4;padding:10px;border-radius:22px;touch-action:manipulation}
+.grid button{position:relative;aspect-ratio:1;border:0;padding:0;border-radius:7px;background:#49bdf6;cursor:pointer}.grid button:hover{background:#7dd2fb}.grid img{width:100%;height:100%}.grid i{position:absolute;right:2px;bottom:1px;font:800 14px/1 "Baloo Da 2",sans-serif;background:#fff;border-radius:5px;padding:3px 4px 0;color:var(--ink)}
+.pal{display:flex;flex-wrap:wrap;gap:6px}.pal button{width:54px;height:54px;border:3px solid transparent;border-radius:14px;background:#ffffff80;padding:3px;cursor:pointer;font:600 14px "Hind Siliguri",sans-serif;color:var(--ink)}.pal img{width:100%;height:100%}.pal button[aria-pressed=true]{background:#fff;border-color:var(--ink)}.make .txt{display:grid;gap:14px}
+@media(max-width:760px){.lab,.make{grid-template-columns:minmax(0,1fr)}.lab svg{order:-1}.lab .txt p{min-height:7.8em}.grid{padding:6px;gap:2px}.grid i{font-size:13px;padding:2px 2px 0}.make .txt{order:-1}}
+</style>
+<section class="band" id="design"><div class="in">
+ <div class="head"><h2>How a level comes together</h2></div>
+ <div class="lab"><div class="txt"><h3 id="sh"></h3><p id="sp"></p><input type="range" id="stage" min="0" max="3" step="0.01" value="1" aria-label="Design stage"><div class="tabs" id="tabs"></div></div><svg id="plan" viewBox="0 0 160 116" role="img" aria-label="Top view of a flower-shaped level"></svg></div>
+ <div class="make"><div class="grid" id="grid"></div><div class="txt"><h3 style="font-size:clamp(28px,3.4vw,40px)">Now design one yourself</h3><p>Pick a piece and place it on the board. Click the same square again to stack it higher. Then play your level in the 3D game above.</p><div class="pal" id="pal"></div><div class="row"><button class="btn" id="go">Play my level</button><button class="btn alt" id="clr">Clear board</button></div><p id="msg" role="status" style="font-weight:600"></p></div></div></div></section>
+
+<style>
+.five{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 22px}.five a{grid-column:span 2}.five a:nth-child(-n+2){grid-column:span 3}.five img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:16px}@media(max-width:620px){.five a,.five a:nth-child(-n+2){grid-column:1/-1}}
+#tools{background:var(--ink);color:#fff}#tools :focus-visible{outline-color:#fff}.tool{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px}.tool a{text-decoration:none;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:18px;align-items:center}.tool img{border-radius:14px;aspect-ratio:3/2;object-fit:cover;width:100%}.tool a:hover h3{text-decoration:underline}.tool p{color:#d5cff0;margin-top:6px;font-size:16px}
+@media(max-width:900px){.tool{grid-template-columns:minmax(0,1fr);gap:26px}}
+</style>
+<section class="band" id="play"><div class="in"><div class="head"><h2>Play in your browser</h2><p>Free to play, nothing to install.</p></div><div class="five" id="web"></div></div></section>
+<section class="band" id="tools"><div class="in"><div class="head"><h2>Tools I made for Unity developers</h2><p>Four editor tools on the Unity Asset Store.</p></div><div class="tool" id="kit"></div></div></section>
+
+<style>
+.job{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.25fr);gap:6px 28px;padding:20px 0;border-top:2px solid #1d144022;align-items:start}.job time{font-weight:600;color:var(--soft);padding-top:2px}.job .bar{grid-column:1/-1;height:10px;background:#1d144014;border-radius:5px;position:relative;margin-bottom:8px}.job .bar i{position:absolute;top:0;bottom:0;border-radius:5px}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+#career{padding-bottom:0}#career .head{grid-template-columns:minmax(0,1fr) auto;align-items:end;margin-bottom:24px}#career.list .head p{display:none}#career.list{padding-bottom:clamp(48px,7vw,96px)}.seg{display:flex;background:#1d144014;border-radius:14px;padding:4px}.seg button{border:0;background:none;border-radius:11px;min-height:44px;padding:4px 16px;font:600 16px "Hind Siliguri",sans-serif;color:var(--ink);cursor:pointer}.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+#trip{height:1010vh;position:relative;background:#fff}.list+#trip,#career:not(.list) #jobs{display:none}
+#view{position:sticky;top:var(--nav,62px);height:calc(100vh - var(--nav,62px));height:calc(100svh - var(--nav,62px));overflow:hidden;background:linear-gradient(#5fc0ff,#fff0cf)}#jc{position:relative;display:block;width:100%;height:100%}
+#yr{position:absolute;inset:0;overflow:hidden}#yr b{position:absolute;right:3vw;top:clamp(20px,4vh,50px);font:800 clamp(120px,25vw,430px)/.8 "Baloo Da 2",sans-serif;color:#fff;opacity:0;transition:opacity .5s;letter-spacing:-.03em}#yr b.on{opacity:.5}.night #yr b.on{opacity:.22}
+.stop{position:absolute;left:max(5vw,18px);top:0;bottom:90px;width:min(400px,34vw);display:grid;align-items:center;opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}.stop.on{opacity:1;visibility:visible}.stop>div{background:#fff;border-radius:22px;padding:24px 26px 26px;display:grid;gap:10px;box-shadow:0 7px 0 #1d144022}.stop time{font-weight:600;color:#a3205a}.stop h3{font-size:clamp(27px,2.7vw,37px)}.stop .n{font:800 clamp(44px,5vw,68px)/.9 "Baloo Da 2",sans-serif;color:var(--red);font-variant-numeric:tabular-nums}
+#line{position:absolute;left:max(5vw,18px);right:max(5vw,18px);bottom:14px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;background:#fff;border-radius:16px;padding:4px 14px 6px}#line button{border:0;background:none;padding:8px 0;min-height:44px;cursor:pointer;text-align:left;font:600 15px/1.2 "Hind Siliguri",sans-serif;color:var(--ink);display:grid;gap:5px;align-content:end}#line i{display:block;height:9px;border-radius:9px;background:#1d14401f;overflow:hidden}#line i b{display:block;height:100%;width:0;background:var(--ink);border-radius:9px}
+#iris{position:absolute;inset:0;background:var(--red);clip-path:circle(0)}#wait{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;font-weight:600;transition:opacity .4s}#wait[hidden]{display:none}
+@media(max-height:480px){.stop{bottom:62px;width:min(340px,40vw)}.stop>div{padding:12px 16px;gap:3px;border-radius:16px}.stop h3{font-size:22px}.stop p,.stop b{font-size:14px;line-height:1.35}.stop .n{font-size:36px}#line{bottom:6px}#line span{display:none}#line button{align-content:center}}
+@media(max-width:860px) and (max-aspect-ratio:12/10){.stop{width:auto;right:max(4vw,14px);left:max(4vw,14px);align-items:end;bottom:66px}.stop>div{padding:16px 18px 18px;gap:6px;border-radius:18px}.stop p{font-size:16px}#line button{align-content:center}#line{bottom:10px;padding:0 10px;left:max(4vw,14px);right:max(4vw,14px)}#line span{display:none}#yr b{top:16px;right:auto;left:0;width:100%;text-align:center;font-size:42vw}#career .head{grid-template-columns:minmax(0,1fr)}.seg{justify-self:start}}
+#contact{background:var(--red);color:#fff;padding-bottom:0;overflow:hidden}#contact .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:30px;align-items:end}#contact .txt{display:grid;gap:18px;padding-bottom:clamp(48px,7vw,96px)}#contact p{font-size:19px}#contact .mail{font:800 clamp(25px,4vw,44px)/1.1 "Baloo Da 2",sans-serif;overflow-wrap:anywhere}#contact :focus-visible{outline-color:#fff}#contact img{width:100%;max-width:470px;justify-self:end}
+@media(max-width:700px){#contact .in{grid-template-columns:minmax(0,1fr);gap:0}#contact .txt{padding-bottom:24px}#contact img{justify-self:center;width:82%}}
+</style>
+<section class="band" id="career"><div class="in"><div class="head"><div style="display:grid;gap:8px"><h2>Roll through my life in games</h2><p>Keep scrolling. The ball starts at engineering university and rolls through every job I’ve had.</p></div><div class="seg" id="seg"><button aria-pressed="true">Journey</button><button aria-pressed="false">Quick list</button></div></div><div id="jobs"></div></div></section>
+<div id="trip"><div id="view"><div id="yr" aria-hidden="true"></div><canvas id="jc" aria-hidden="true"></canvas><div id="stops"></div><div id="line"></div><div id="iris" aria-hidden="true"></div><div id="wait">Building the islands…</div></div></div>
+<footer class="band" id="contact"><div class="in"><div class="txt"><h2>Let’s make something people play</h2><p>I’ve made cricket simulations, hyper-casual hits and web games with Unity, C#, Cocos Creator and PlayCanvas. I also like teaching: I’ve trained 50+ students in game development. I speak English and Bangla.</p><a class="mail" href="mailto:mostofart@gmail.com">mostofart@gmail.com</a><div class="row"><a class="btn alt" href="https://www.linkedin.com/in/golammostofa007/">LinkedIn</a><a class="btn alt" href="https://github.com/gmostofa">GitHub</a><a class="btn alt" href="https://www.youtube.com/@learnwithgm6927">YouTube</a></div></div><img src="img/gm.webp" alt="Golam Mostofa"></div></footer>
+
+<script src="lib/three.min.js"></script>
+<script src="game.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i), GP = 'https://play.google.com/store/apps/details?id=';
+$('more').innerHTML = [
+ ['goli','Goli Cricket','Realtime multiplayer cricket. I built the multiplayer with Unity, GameSparks and Firebase.','https://www.youtube.com/watch?v=VfEryuvHmTQ'],
+ ['cricket','Cricket Career Super League','I made the cricket gameplay and the data system that simulates player careers.',GP+'com.zapak.cc.superleague'],
+ ['pawn','Pawn Shop Master','Trade old items wisely and become a tycoon.',GP+'com.alphapotato.pawnshopmaster'],
+ ['merge','Merge City Puzzle','I built the gameplay and a merge system that can be reused in other games.',GP+'com.kolpoverse.mergecitypuzzle'],
+ ['kitchen','Kitchen Hero','I made the arcade idle mechanics for market testing.',GP+'com.kolpoverse.kitchenhero'],
+ ['club','Club Owner','I made the idle mechanics and the short side games.',GP+'com.kolpoverse.clubowner']
+].map(([i,t,p,u]) => `<a href="${u}"><img src="img/${i}.webp" alt="" loading="lazy"><h3>${t}</h3><p>${p}</p></a>`).join('');
+const PG = 'https://playgama.com/game/';
+$('web').innerHTML = [
+ ['flower','Flower Sort 3D','Sort petals until each pot holds three matching blooms.',PG+'flower-sort-3d'],
+ ['emoji','Solitaire Emoji Jam','A new twist on the classic card game.',PG+'solitaire-emoji-jam'],
+ ['fit','Fit Master 3D','Fit all the food into the box.',PG+'fit-master-3d'],
+ ['swing','Happy Swing','Swing from point to point. Timing is everything.',PG+'happy-swing'],
+ ['treezzle','Treezzle','A tree-shaped puzzle prototype.','https://gmostofa.itch.io/treezzle']
+].map(([i,t,p,u]) => `<a href="${u}"><img src="img/${i}.webp" alt="" loading="lazy"><h3>${t}</h3><p>${p}</p></a>`).join('');
+const AS = 'https://assetstore.unity.com/packages/tools/utilities/';
+$('kit').innerHTML = [
+ ['pvc','Prefab Version Control','Save prefab versions and roll back changes inside Unity.','prefab-version-control-pvc-350880'],
+ ['inspector','Quick Inspector','Select, inspect and manage components from one grid view.','quick-inspector-309957'],
+ ['saver','Easy PlayMode Saver','Keep the component changes you make in Play mode.','easy-editor-save-257189'],
+ ['scene','Easy Scene Utility','Find and open every scene in the project from one place.','scene-utility-254891']
+].map(([i,t,p,u]) => `<a href="${AS+u}"><img src="img/${i}.webp" alt="" loading="lazy"><div><h3>${t}</h3><p>${p}</p></div></a>`).join('');
+// Career journey: seven stops. The 3D files load only when the visitor gets close.
+const STOPS = [
+ ['2010','2010 to 2015','Engineering university','Rajshahi University of Engineering and Technology','Bachelor of Engineering, first class with distinction.'],
+ ['2015','Oct 2015 to Oct 2019','Lead game programmer','Pechas Game Studios','I worked on Goli Cricket, a realtime multiplayer game, and the Cricket Career series.'],
+ ['2019','Nov 2019 to Apr 2020','Head game development trainer','Logical Triangle','I trained 50+ students in Unity, from the basics to publishing.'],
+ ['2020','Apr 2020 to Feb 2023','Game programmer','Alpha Potato','downloads for Prank Master 3D, the game I created here.','count'],
+ ['2023','Mar to Oct 2023','Senior game programmer','Kolpoverse Studios','My work here included Merge City Puzzle, Kitchen Hero and Club Owner.'],
+ ['2024','Nov 2023 to Dec 2024','Career break','',''],
+ ['2025','Jan 2025 to now','Creative level designer','playnoob','I design Hole It 3D levels from scratch: more than 300 so far.']];
+$('yr').innerHTML = STOPS.map(s => `<b>${s[0]}</b>`).join('');
+$('stops').innerHTML = STOPS.map(([y,d,t,c,p,n]) => `<section class="stop"><div><time>${d}</time><h3>${t}</h3>${c?`<b>${c}</b>`:''}${n?'<span class="n" id="cnt">0</span>':''}${p?`<p>${p}</p>`:''}</div></section>`).join('');
+$('line').innerHTML = STOPS.map(s => `<button aria-label="${s[0]}: ${s[2]}"><i><b></b></i><span>${s[0]}</span></button>`).join('');
+{ const trip = $('trip'), cards = [...document.querySelectorAll('.stop')], years = [...$('yr').children], bars = [...document.querySelectorAll('#line b')], unit = () => (trip.offsetHeight-$('view').offsetHeight)/7.02; let J = null, load = 0, cur = -1; const nav = () => document.querySelector('nav').offsetHeight, fitNav = () => document.documentElement.style.setProperty('--nav',nav()+'px'); fitNav(); addEventListener('resize',fitNav);
+ const at = () => Math.max(0,Math.min(6.9999,(nav()-trip.getBoundingClientRect().top)/unit()));
+ const card = p => { const k = p>6.8 ? 9 : Math.min(6,Math.floor(p+.08)); if (k!==cur) { cur = k; cards.forEach((e,i) => e.classList.toggle('on',i===k)); years.forEach((e,i) => e.classList.toggle('on',i===k)); } bars.forEach((e,i) => e.style.width = Math.max(0,Math.min(1,p-i))*100+'%'); $('view').classList.toggle('night',p>4.9&&p<5.93); const c = Math.round(100*Math.min(1,Math.max(0,(p-2.95)/.55))**2); $('cnt').textContent = c>=100?'100M+':c+'M'; };
+ const add = src => new Promise((ok,no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
+ const start = async () => { if (load) return; load = 1; try { await Promise.all([add('pack.js'),add('journey.js'),document.fonts?.load('800 40px "Baloo Da 2"')]); await new Promise(r => setTimeout(r,30)); J = createJourney($('jc'),{sky:(a,b) => $('view').style.background = `linear-gradient(${a},${b})`, iris:v => $('iris').style.clipPath = v?`circle(${v[2]}px at ${v[0]}px ${v[1]}px)`:'circle(0)', frame:card}); J.jump(at()); J.to(at()); $('wait').hidden = true; window.journey = J; } catch (e) { console.error(e); view(1); } };
+ const scroll = () => { const p = at(); if (J) J.to(p); else card(p); }; addEventListener('scroll',scroll,{passive:true}); addEventListener('resize',scroll); card(0);
+ const soon = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { soon.disconnect(); start(); } },{rootMargin:'1800px 0px'}); soon.observe(trip);
+ $('line').onclick = e => { const b = e.target.closest('button'); if (b) scrollTo({top:trip.getBoundingClientRect().top+scrollY-nav()+([...$('line').children].indexOf(b)+.3)*unit(), behavior:'instant'}); };
+ const view = k => { $('career').classList.toggle('list',!!k); [...$('seg').children].forEach((b,i) => b.setAttribute('aria-pressed',i===k)); if (!k) scroll(); }; $('seg').onclick = e => { const b = e.target.closest('button'); if (b) view([...$('seg').children].indexOf(b)); }; }
+// Career list: from and to in years, drawn on one shared 2015 to 2027 scale
+$('jobs').innerHTML = [
+ [2025,2027,'Jan 2025 to now','Creative level designer','playnoob','Designing Hole It 3D levels from scratch: more than 300 so far.','#f0322f'],
+ [2023.83,2025,'Nov 2023 to Dec 2024','Career break','','','#1d144055'],
+ [2023.17,2023.83,'Mar to Oct 2023','Senior game programmer','Kolpoverse Studios','Played a key role in designing and developing hybrid-casual games for market testing, and balanced their economies with the game designers.','#1fa8ee'],
+ [2020.25,2023.17,'Apr 2020 to Feb 2023','Game programmer','Alpha Potato','Created Prank Master 3D, and took many hyper-casual prototypes from idea to delivery.','#ff7fb2'],
+ [2019.83,2020.25,'Nov 2019 to Apr 2020','Head game development trainer','Logical Triangle','Trained 50+ students in Unity, from the basics to publishing.','#23b26d'],
+ [2015.75,2019.83,'Oct 2015 to Oct 2019','Lead game programmer','Pechas Game Studios','Worked on Goli Cricket, a realtime multiplayer game, and the Cricket Career series.','#ffb800'],
+ [0,0,'2010 to 2015','Bachelor of Engineering','Rajshahi University of Engineering and Technology','First class with distinction.','']
+].map(([a,b,d,t,c,p,k]) => `<div class="job">${b?`<div class="bar"><i style="left:${(a-2015)/12*100}%;width:${(b-a)/12*100}%;background:${k}"></i></div>`:''}<time>${d}</time><div><h3>${t}</h3>${c}</div><p>${p}</p></div>`).join('');
+
+// ---------- Game
+let icon = {}, g, cur = 0, prev = '';
+const card = (h,p,btns) => { $('ch').textContent = h; $('cp').textContent = p; $('cb').innerHTML = ''; btns.forEach(([t,f,alt]) => { const b = document.createElement('button'); b.className = 'btn'+(alt?' alt':''); if (alt) b.style.background = '#ffe48a'; b.textContent = t; b.onclick = f; $('cb').append(b); }); $('card').hidden = false; };
+const jump = id => $(id).scrollIntoView();
+const ui = {
+ level(){ prev = ''; $('hud').innerHTML = ''; },
+ goals(left, hit){ if (!prev) { $('hud').innerHTML = Object.keys(left).map(k => `<div class="chip" id="g-${k}"><img src="${icon[k]}" alt="${KINDS[k].name}"><span></span></div>`).join('') + '<div class="chip clock"><span id="clk"></span></div>'; prev = 1; }
+  for (const k in left) { const e = $('g-'+k); e.lastChild.textContent = left[k] || '✓'; e.classList.toggle('done', !left[k]); }
+  if (hit) { const e = $('g-'+hit); e.classList.remove('hit'); void e.offsetWidth; e.classList.add('hit'); } },
+ time(t){ const e = $('clk'), s = '0:'+String(Math.ceil(t)).padStart(2,'0'); if (e && e.textContent !== s) e.textContent = s; },
+ state(s, L, sec){
+  if (s==='ready' || s==='play') $('card').hidden = true;
+  $('tip').textContent = s==='ready' ? 'Move the hole over the pieces. Clear the ones shown above.' : `Level: ${L.name}`;
+  if (s==='over') card('Time’s up', 'Every level needs the right amount of pressure. Want a little more time?', [['Add 20 seconds',() => g.moreTime(20)],['Start again',() => g.restart(),1]]);
+  if (s==='won') { const more = cur < LEVELS.length-1, left = `${sec} ${sec===1?'second':'seconds'} left.`;
+   if (L.mine) card('Your level works', `You cleared it with ${left}`, [['Change my level',() => jump('grid')],['See my games',() => jump('games'),1]]);
+   else card('Level clear', `${left} That’s one of mine. I’ve designed more than 300 for Hole It 3D.`, [more ? ['Next level',() => g.load(LEVELS[++cur])] : ['Design your own',() => jump('grid')],['See my games',() => jump('games'),1]]); } }
+};
+try { g = createGame($('c'), ui); icon = g.icons(); g.load(LEVELS[0]); g.fit(); }
+catch (e) { console.error(e); $('c').hidden = true; $('tip').textContent = 'This browser can’t show the 3D level. Everything else on the page still works.'; }
+
+// ---------- Stage slider: one level drawn four ways
+const ST = [['Idea','Start with a picture','A good level begins with a shape people recognise at once. Here it’s a flower, because petals make natural clusters to clear.'],['Layout','Block out the pieces','Plain markers come first. They show whether a small hole can get through every gap, and whether the shape still reads from above.'],['Tuning','Set the pressure','The dotted line is the route a player is likely to take. The timer and the tall towers decide where they have to slow down.'],['Finish','Dress it and play it','Real pieces go in. Then it’s played many times, and anything unfair or dull gets moved.']];
+const F = LEVELS[1], X = x => 80+x*9.6, Y = z => 58+z*9.6;
+const petal = i => { const a = i*60; return `<ellipse cx="${X(3.1)}" cy="58" rx="19" ry="10.5" transform="rotate(${a} 80 58)"/>`; };
+const route = [[0,5],[1.6,3],[2.4,4.3],[3.6,2.6],[4.6,0],[2.8,0],[3.4,-2.6],[2,-4.2],[0.6,-2.4],[-1.8,-4.2],[-3.4,-2.6],[-2.6,0],[-4.6,.3],[-3.4,2.8],[-1.9,4.1],[-.9,1.6],[0,0]].map(([x,z]) => [X(x),Y(z)]);
+let dR = `M${route[0]}`; for (let i=1;i<route.length-1;i++) dR += `Q${route[i]} ${(route[i][0]+route[i+1][0])/2},${(route[i][1]+route[i+1][1])/2}`;
+$('plan').innerHTML = `<rect x="5" y="3" width="150" height="110" rx="10" fill="#1fa8ee"/>
+<g id="s0" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"><path stroke="#ffffff30" stroke-width=".4" d="${Array.from({length:14},(_,i)=>`M${15+i*10} 4V112`).join('')}${Array.from({length:10},(_,i)=>`M6 ${13+i*10}H154`).join('')}"/>${[0,1,2,3,4,5].map(petal).join('')}<circle cx="80" cy="58" r="13"/><path d="M12 16Q28 12 26 28M148 16Q132 12 134 28M12 100Q28 104 26 88M148 100Q132 104 134 88"/></g>
+<g id="s1">${F.cols.map(c=>`<circle cx="${X(c.x)}" cy="${Y(c.z)}" r="4.2" fill="${c.n>3?'#9bb4d6':'#e6eef9'}"/>`).join('')}</g>
+<g id="s3">${F.cols.map(c=>`<image x="${X(c.x)-6}" y="${Y(c.z)-6}" width="12" height="12" href="${icon[c.k]||''}"/>`).join('')}</g>
+<g id="s2"><path d="${dR}" fill="none" stroke="#1d1440" stroke-width="1.7" stroke-dasharray="3 2.4" stroke-linecap="round"/><circle cx="${X(0)}" cy="${Y(4.9)}" r="5" fill="#1d1440" stroke="#fff"/>${F.cols.filter(c=>c.n>3).map(c=>`<circle cx="${X(c.x)}" cy="${Y(c.z)}" r="7" fill="none" stroke="#ffcf24" stroke-width="1.6"/>`).join('')}<rect x="66" y="50.5" width="28" height="14" rx="4" fill="#1d1440"/><text x="80" y="60.8" text-anchor="middle" font-family="Baloo Da 2" font-weight="800" font-size="9.5" fill="#fff">0:40</text></g>`;
+$('tabs').innerHTML = ST.map((s,i) => `<button data-i="${i}">${s[0]}</button>`).join('');
+let at = -1;
+const show = () => { const t = +$('stage').value, k = Math.round(t), near = i => Math.max(0,1-Math.abs(t-i));
+ $('s0').style.opacity = Math.max(near(0), t<1?.35:.35*Math.max(0,2-t)); $('s1').style.opacity = t<=2 ? Math.min(1,t) : Math.max(0,3-t); $('s2').style.opacity = near(2); $('s3').style.opacity = Math.max(0,t-2);
+ if (k !== at) { at = k; $('sh').textContent = ST[k][1]; $('sp').textContent = ST[k][2]; [...$('tabs').children].forEach((b,i) => b.setAttribute('aria-pressed', i===k)); } };
+$('stage').oninput = show; $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { $('stage').value = b.dataset.i; show(); } }; show();
+
+// ---------- Level editor (11 x 8 squares, kept if the page reloads)
+const GW = 11, GH = 8, blank = () => Array(GW*GH).fill(null);
+const heart = () => { const c = blank(); ['..bb...bb..','.bddb.bddb.','.bdddbdddb.','.bdddddddb.','..bdddddb..','...bdddb...','....bdb....','.....b.....'].forEach((r,y) => [...r].forEach((ch,x) => { if (ch!=='.') c[y*GW+x] = {k:ch==='b'?'berry':'donut', n:1}; })); return c; };
+let cells = heart(), pick = 'cube';
+const drawCell = i => { const c = cells[i], b = $('grid').children[i]; b.innerHTML = c ? `<img src="${icon[c.k]||''}" alt="">${c.n>1?`<i>${c.n}</i>`:''}` : ''; b.setAttribute('aria-label', `Row ${Math.floor(i/GW)+1}, column ${i%GW+1}: ${c ? `${KINDS[c.k].name}, ${c.n} high` : 'empty'}`); };
+$('grid').innerHTML = cells.map((_,i) => `<button data-i="${i}"></button>`).join('');
+$('pal').innerHTML = Object.keys(KINDS).map(k => `<button data-k="${k}" aria-label="${KINDS[k].name}" title="${KINDS[k].name}"><img src="${icon[k]||''}" alt=""></button>`).join('') + '<button data-k="" style="width:auto;padding:3px 14px">Erase</button>';
+const mark = () => [...$('pal').children].forEach(b => b.setAttribute('aria-pressed', b.dataset.k===pick)); mark();
+$('pal').onclick = e => { const b = e.target.closest('button'); if (b) { pick = b.dataset.k; mark(); } };
+const put = (i, stack) => { const c = cells[i]; if (!pick) cells[i] = null; else if (c && c.k===pick) { if (!stack) return; c.n = c.n>=6 ? 1 : c.n+1; } else cells[i] = {k:pick,n:1}; drawCell(i); $('msg').textContent = ''; };
+$('grid').onclick = e => { const b = e.target.closest('button'); if (b) put(+b.dataset.i, true); };
+$('grid').onpointerover = e => { const b = e.target.closest('button'); if (b && e.buttons===1 && e.pointerType==='mouse') put(+b.dataset.i, false); };
+$('clr').onclick = () => { cells = blank(); cells.forEach((_,i) => drawCell(i)); $('msg').textContent = ''; };
+const playMine = () => { const cols = []; cells.forEach((c,i) => c && cols.push({x:(i%GW-5)*1.2, z:Math.floor(i/GW)*1.12-4.6, k:c.k, n:c.n}));
+ if (!cols.length) { $('msg').textContent = 'Place at least one piece first.'; return; }
+ cur = LEVELS.length; g.load({name:'Your own', mine:1, time:Math.min(59, 12+Math.round(cols.length*.8)), goal:[...new Set(cols.map(c => c.k))], start:[0,4.9], cols}); jump(innerWidth<861?'game':'top'); };
+$('go').onclick = () => g && playMine();
+const boot = s => { if (s?.cells?.length === GW*GH) cells = s.cells; cells.forEach((_,i) => drawCell(i)); };
+window.claude?.hot?.snapshot?.(() => ({cells})); window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot();
+}
+</script></body></html>
